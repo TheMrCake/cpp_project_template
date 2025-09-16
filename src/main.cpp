@@ -1,4 +1,6 @@
-#include "SFML/Graphics.hpp"
+#include "SFML/Graphics/RenderWindow.hpp"
+#include "SFML/Graphics/CircleShape.hpp"
+#include "SFML/Window/Event.hpp"
 
 int main(){
   sf::RenderWindow window(sf::VideoMode({200, 200}), "SFML works!");
